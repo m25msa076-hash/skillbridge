@@ -1,0 +1,5 @@
+{
+  "name": "SkillBridge: Local Skills Marketplace",
+  "description": "A web application that connects students with local professional educators for practical skills training. The platform is managed by an HR Admin who oversees subjects, pricing, and educator verification.",
+  "requestFramePermissions": []
+}
